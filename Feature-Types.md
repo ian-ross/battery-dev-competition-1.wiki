@@ -1,0 +1,1 @@
+List data feature types and their potential relation to battery degradation.
