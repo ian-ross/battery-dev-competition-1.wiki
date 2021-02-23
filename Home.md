@@ -5,7 +5,7 @@ This is a staging ground for information which supports ideas and concepts we ma
 The first place to go is the 'What is the real problem' page, we should use this problem scenario to guide our solution.
 
 The other pages are and their purpose is:
-* Page X
-* Page Y 
+* Battery Degradation Mechanics - Specify what causes the capacity of batteries to fail, this could be a list of environmental/physical/chemical phenomena
+* Feature Types - Take screenshots of features you see in the data and explain their effect in capacity and how we can model them.
 
-Please create and contribute to the pages as you see fit. Ideally
+Please create and contribute to the pages as you see fit.
